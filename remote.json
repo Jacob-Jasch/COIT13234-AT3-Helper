@@ -1,0 +1,41 @@
+[
+  {
+    "id": "remote-1",
+    "title": "Help cooking dinner",
+    "category": "Practical Help",
+    "requesterName": "Riley",
+    "estimatedHours": 1,
+    "helpType": "Campus",
+    "description": "Need someone to help prepare a simple dinner.",
+    "email": "riley@example.com",
+    "lat": -27.4701,
+    "lon": 153.0252,
+    "accepted": false
+  },
+  {
+    "id": "remote-2",
+    "title": "Teach beginner D&D basics",
+    "category": "Social",
+    "requesterName": "Kai",
+    "estimatedHours": 1,
+    "helpType": "Online",
+    "description": "Looking for someone to explain basic D&D rules to a new group.",
+    "email": "kai@example.com",
+    "lat": -27.4715,
+    "lon": 153.0248,
+    "accepted": false
+  },
+  {
+    "id": "remote-3",
+    "title": "Phone setup help",
+    "category": "Technology",
+    "requesterName": "Nina",
+    "estimatedHours": 1,
+    "helpType": "Local",
+    "description": "Need help setting up email and security settings on a new phone.",
+    "email": "nina@example.com",
+    "lat": -27.4687,
+    "lon": 153.0268,
+    "accepted": false
+  }
+]
